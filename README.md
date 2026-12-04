@@ -2,8 +2,6 @@
 
 Head of Engineering @ <a href="https://www.pine.ca">Pine 🌲</a>
 
-I occasionally write blog posts too: https://hayden.dev
-
 #### Projects
 
 - [guided-review](https://github.com/HaydenMeloche/guided-review): an AI-assisted TUI for reviewing code changes
